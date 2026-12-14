@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pre-qin",
+    "name": "先秦",
+    "yearRange": [-2070, -221],
+    "riverZRange": [-120, -90],
+    "palette": {
+      "frameColor": "#232522",
+      "accentColor": "#5E7A69",
+      "silkInner": "#F6DFB0",
+      "silkOuter": "#8C5826",
+      "candleColor": "#FFA947"
+    },
+    "geometry": {
+      "sides": 4,
+      "roofTiers": 1,
+      "aspectRatio": 1.15,
+      "hasUpturnedEaves": false,
+      "hasPinwheel": false,
+      "hasWindBells": false,
+      "hasTassels": false,
+      "patternStyle": "taotie_huiwen"
+    },
+    "soundscape": "bronze_chime"
+  },
+  {
+    "id": "tang",
+    "name": "唐代",
+    "yearRange": [618, 907],
+    "riverZRange": [-45, -15],
+    "palette": {
+      "frameColor": "#361810",
+      "accentColor": "#DFAF5E",
+      "silkInner": "#FFF5D4",
+      "silkOuter": "#B84326",
+      "candleColor": "#FFB347"
+    },
+    "geometry": {
+      "sides": 6,
+      "roofTiers": 2,
+      "aspectRatio": 1.5,
+      "hasUpturnedEaves": true,
+      "hasPinwheel": true,
+      "hasWindBells": true,
+      "hasTassels": true,
+      "patternStyle": "baoxianghua"
+    },
+    "soundscape": "tang_pipa_breeze"
+  },
+  {
+    "id": "song",
+    "name": "宋代",
+    "yearRange": [960, 1279],
+    "riverZRange": [-15, 15],
+    "palette": {
+      "frameColor": "#4A3A2C",
+      "accentColor": "#98B4AC",
+      "silkInner": "#F5F2E6",
+      "silkOuter": "#8AA39B",
+      "candleColor": "#FFE0A3"
+    },
+    "geometry": {
+      "sides": 6,
+      "roofTiers": 1,
+      "aspectRatio": 1.7,
+      "hasUpturnedEaves": false,
+      "hasPinwheel": false,
+      "hasWindBells": false,
+      "hasTassels": true,
+      "patternStyle": "ice_crackle"
+    },
+    "soundscape": "jiangnan_rain_guqin"
+  },
+  {
+    "id": "modern",
+    "name": "近代",
+    "yearRange": [1840, 1949],
+    "riverZRange": [45, 75],
+    "palette": {
+      "frameColor": "#1F332B",
+      "accentColor": "#C48A47",
+      "silkInner": "#FFF8E3",
+      "silkOuter": "#C98D3E",
+      "candleColor": "#FFDF9E"
+    },
+    "geometry": {
+      "sides": 6,
+      "roofTiers": 1,
+      "aspectRatio": 1.45,
+      "hasUpturnedEaves": false,
+      "hasPinwheel": false,
+      "hasWindBells": false,
+      "hasTassels": false,
+      "patternStyle": "begonia_glass"
+    },
+    "soundscape": "clock_paper_turn"
+  }
+]

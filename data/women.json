@@ -1,0 +1,812 @@
+[
+  {
+    "id": "w-preqin-fuhao",
+    "name": "妇好",
+    "courtesyName": "庙号母辛",
+    "dynastyId": "pre-qin",
+    "eraLabel": "商代晚期",
+    "lifespan": "约公元前 1250 — 前 1200",
+    "birthplace": "殷商（今河南安阳殷墟）",
+    "tags": ["统帅", "祭司", "政治家"],
+    "quote": "登妇好三千，登旅万，呼伐羌。",
+    "biography": "中国历史上有据可查的第一位女性军事统帅与大祭司。商王武丁配偶，拥有独立封地与军权，曾率一万三千大军征讨羌方、土方、巴方，并主持国家最高等级祭祀。1976 年安阳殷墟妇好墓出土重达九公斤的双虎噬人纹青铜大钺，印证其赫赫军功。",
+    "historicalSources": [
+      { "book": "《甲骨文合集》39902", "excerpt": "辛巳卜，争贞：今者王共人，呼妇好伐土方，受有佑。" },
+      { "book": "《殷墟妇好墓》考古报告", "excerpt": "墓内随葬青铜大钺二件，铭文“妇好”，乃商代军权之重器。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "general_axe",
+      "motif": "bronze_yue",
+      "sealChar": "好",
+      "sourceCredit": "代像出处：参考殷墟妇好墓出土青铜大钺与商代玉人像意象改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-tang-pingyang",
+        "relation": "兵戈回响",
+        "note": "相隔一千八百年，唐代平阳昭公主同以女子之身独领一军、以军礼下葬。"
+      },
+      {
+        "targetWomanId": "w-song-lianghongyu",
+        "relation": "巾帼统帅",
+        "note": "从殷商大钺到黄天荡战鼓，一脉相承的中国古代女将谱系。"
+      }
+    ]
+  },
+  {
+    "id": "w-preqin-xumufuren",
+    "name": "许穆夫人",
+    "courtesyName": "姬姓",
+    "dynastyId": "pre-qin",
+    "eraLabel": "春秋早期",
+    "lifespan": "约公元前 690 — 前 630",
+    "birthplace": "卫国（今河南淇县）",
+    "tags": ["诗人", "政治家"],
+    "quote": "载驰载驱，归唁卫侯。驱马悠悠，言至于漕。",
+    "biography": "中国文学史上第一位留下姓氏与作品的爱国女诗人。原为卫国公主，远嫁许国。公元前 660 年狄人破卫，她不顾许国大夫阻拦，毅然驱车回国奔丧谋求复国，并在途中赋成《诗经·鄘风·载驰》，以刚烈真挚的诗句开中国女性诗史先河。",
+    "historicalSources": [
+      { "book": "《诗经·鄘风·载驰》", "excerpt": "既不我嘉，不能旋反。视尔不藏，我思不远。" },
+      { "book": "《左传·闵公二年》", "excerpt": "许穆夫人赋《载驰》。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "poet_chariot",
+      "motif": "bamboo_slips",
+      "sealChar": "驰",
+      "sourceCredit": "代像出处：参考春秋战国漆器车马与礼服剪影重构"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-song-liqingzhao",
+        "relation": "家国诗心",
+        "note": "由《载驰》忧卫至《夏日绝句》叹宋，家国危难之际皆见女子风骨。"
+      },
+      {
+        "targetWomanId": "w-tang-shangguanwaner",
+        "relation": "文坛先声",
+        "note": "上官婉儿品评天下诗文，承续自《诗经》以来女性言志传统。"
+      }
+    ]
+  },
+  {
+    "id": "w-preqin-leizu",
+    "name": "嫘祖",
+    "courtesyName": "西陵氏",
+    "dynastyId": "pre-qin",
+    "eraLabel": "上古传说至先秦典籍",
+    "lifespan": "上古时代",
+    "birthplace": "西陵（今湖北或四川一带）",
+    "tags": ["科学", "工艺革新"],
+    "quote": "西陵氏之女，始教民育蚕，治丝茧以供衣服。",
+    "biography": "先秦礼书与史籍中记载的“先蚕”始祖，凝结了新石器时代无数女性探索养蚕、缫丝、织帛技术的集体智慧。丝绸工艺的发明不仅改变了服饰史，也成为后来丝绸之路跨越欧亚文明的技术源头。",
+    "historicalSources": [
+      { "book": "《通鉴外纪》引古礼", "excerpt": "西陵氏之女嫘祖，为帝元妃，始教民育蚕，治丝茧以供衣服。" },
+      { "book": "《周礼·天官·内宰》", "excerpt": "中春，诏后帅外内命妇始蚕于北郊。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "weaver_silk",
+      "motif": "silk_cocoon",
+      "sealChar": "蚕",
+      "sourceCredit": "代像出处：参考先秦采桑纹青铜壶图像与汉画像石蚕桑图意象改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-song-huangdaopo",
+        "relation": "衣被天下",
+        "note": "上古育蚕缫丝与宋元棉纺革新，共同塑造了中华纺织技术史。"
+      },
+      {
+        "targetWomanId": "w-preqin-unnamed-weaver",
+        "relation": "集体之名",
+        "note": "“先蚕”之名背后，是万千无名女性在桑林与机杼间的漫长劳作。"
+      }
+    ]
+  },
+  {
+    "id": "w-preqin-baqing",
+    "name": "巴寡妇清",
+    "courtesyName": "巴清",
+    "dynastyId": "pre-qin",
+    "eraLabel": "战国末期 — 秦初",
+    "lifespan": "约公元前 259 — 前 210",
+    "birthplace": "巴郡枳县（今重庆涪陵）",
+    "tags": ["科学", "工商业家"],
+    "quote": "清，寡妇也，能守其业，用财自卫，不见侵犯。",
+    "biography": "战国末至秦初执掌丹砂（朱砂）矿冶与水银提炼产业的传奇女实业家。她不仅精通采矿冶炼与商队调度，还蓄养千余武装护卫商路，富甲一方。秦始皇视之为贞妇而客之，为其筑“怀清台”以表敬重。",
+    "historicalSources": [
+      { "book": "《史记·货殖列传》", "excerpt": "巴寡妇清，其先得丹穴，而擅其利数世，家亦不訾。秦皇帝以为贞妇而客之，为筑女怀清台。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "merchant_vessel",
+      "motif": "cinnabar_tripod",
+      "sealChar": "清",
+      "sourceCredit": "代像出处：参考巴蜀战国青铜礼器与丹砂矿冶意象改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-modern-wujianxiong",
+        "relation": "格物探微",
+        "note": "从先秦丹砂冶炼到近代原子核实验，跨越两千年的物质探索。"
+      }
+    ]
+  },
+  {
+    "id": "w-preqin-zhonglichun",
+    "name": "钟离春",
+    "courtesyName": "无盐君",
+    "dynastyId": "pre-qin",
+    "eraLabel": "战国中期",
+    "lifespan": "约公元前 340 — 前 300",
+    "birthplace": "齐国无盐邑（今山东东平）",
+    "tags": ["政治家", "谏臣"],
+    "quote": "殆哉！殆哉！举手拊膝，直陈齐国四殆。",
+    "biography": "战国齐国无盐邑奇女子。她主动叩宫求见齐宣王，不以容貌取悦，而是当庭剖析外敌环伺、内政奢靡、贤臣隐退、佞臣当道“四殆”危机，促使齐宣王拆渐台、罢女乐、进直言，奠定齐国中兴格局。",
+    "historicalSources": [
+      { "book": "《列女传·辩通传》", "excerpt": "钟离春者，齐无盐邑之女，宣王之正后也。自谒宣王，举手拊膝曰：“殆哉！殆哉！”" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "scholar_debate",
+      "motif": "jade_tablet",
+      "sealChar": "直",
+      "sourceCredit": "代像出处：参考汉代画像石《列女传》辩通卷构图改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-tang-shangguanwaner",
+        "relation": "庙堂直言",
+        "note": "皆以过人识见与辞令介入朝政，打破深宫沉默。"
+      },
+      {
+        "targetWomanId": "w-modern-qiujin",
+        "relation": "危言醒世",
+        "note": "危邦不避讳，直陈时弊以图变革的担当一脉相承。"
+      }
+    ]
+  },
+  {
+    "id": "w-preqin-unnamed-weaver",
+    "name": "殷周织帛女工（佚名）",
+    "courtesyName": "",
+    "dynastyId": "pre-qin",
+    "eraLabel": "商周时期",
+    "lifespan": "约公元前 11 — 前 8 世纪",
+    "birthplace": "中原及江汉流域",
+    "tags": ["无名者", "科学", "工艺革新"],
+    "quote": "八月载绩，载玄载黄，我朱孔阳。",
+    "biography": "《诗经·豳风·七月》中采桑、绩麻、染帛的无数先秦无名女工。考古出土的商周提花绮、朱砂印染丝织品，显示她们已掌握复杂经纬提花与植物矿物媒染工艺，却从未在青铜铭文中留下姓名。",
+    "historicalSources": [
+      { "book": "《诗经·豳风·七月》", "excerpt": "女执懿筐，遵彼微行，爰求柔桑。" }
+    ],
+    "portrait": {
+      "tier": "artifact_minimal",
+      "assetUrl": null,
+      "fallbackSilhouette": "loom_shuttle",
+      "motif": "bone_shuttle",
+      "sealChar": "织",
+      "sourceCredit": "无名者器物代像：以先秦骨梭与陶纺轮致敬失名的织造女工"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-preqin-leizu",
+        "relation": "技艺之源",
+        "note": "神话中“先蚕”的桂冠，由无数日常纺绩的双手织就。"
+      },
+      {
+        "targetWomanId": "w-modern-unnamed-textile",
+        "relation": "机杼回声",
+        "note": "跨越三千年，从古木织机到近代沪上纱厂女工的沉默接力。"
+      }
+    ]
+  },
+  {
+    "id": "w-tang-shangguanwaner",
+    "name": "上官婉儿",
+    "courtesyName": "昭容",
+    "dynastyId": "tang",
+    "eraLabel": "武周 — 中宗朝",
+    "lifespan": "664 — 710",
+    "birthplace": "陕州陕县（今河南三门峡）",
+    "tags": ["诗人", "政治家", "文论家"],
+    "quote": "叶下洞庭初，思君万里余。露浓香被冷，月落锦屏虚。",
+    "biography": "盛唐前夜执掌内廷制诰、品评天下诗文的女政治家与文学批评家。她虽生于掖庭罪籍，却凭借渊博学识起草诏书、主持文坛雅集，推动唐诗由六朝绮丽向盛唐风骨过渡，被称为“巾帼宰相”。",
+    "historicalSources": [
+      { "book": "《旧唐书·后妃传》", "excerpt": "婉儿既与武氏密谋，自通天已来，内掌诏命，掞丽可观。" },
+      { "book": "《全唐诗》卷五", "excerpt": "潇湘水国傍洄溪，蟹稻丰登远近齐。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "tang_scholar",
+      "motif": "golden_brush",
+      "sealChar": "婉",
+      "sourceCredit": "代像出处：参考盛唐执笔仕女壁画与陕西咸阳上官婉儿墓志意象改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-tang-xuetao",
+        "relation": "唐诗女声",
+        "note": "上官婉儿开启宫廷诗风评品，薛涛则以蜀中女校书续写唐诗清响。"
+      },
+      {
+        "targetWomanId": "w-song-liqingzhao",
+        "relation": "女批评家",
+        "note": "同为敢于评点当代名家、确立独立审美标准的女性文论先驱。"
+      }
+    ]
+  },
+  {
+    "id": "w-tang-pingyang",
+    "name": "平阳昭公主",
+    "courtesyName": "李氏",
+    "dynastyId": "tang",
+    "eraLabel": "隋末唐初",
+    "lifespan": "约 598 — 623",
+    "birthplace": "长安（今陕西西安）",
+    "tags": ["统帅", "政治家"],
+    "quote": "公主亲执金鼓，号令严明，世称娘子军。",
+    "biography": "唐高祖李渊第三女。隋末大乱时，她在关中散尽家财招兵买马，收编群雄至七万余众，军纪严明、屡克要冲，并镇守太原东大门苇泽关（后因之更名“娘子关”）。逝后李渊破例诏以“前后部羽葆鼓吹”军礼下葬，史无前例。",
+    "historicalSources": [
+      { "book": "《新唐书·诸帝公主传》", "excerpt": "时号“娘子军”。及薨，诏加前后部羽葆鼓吹、大辂、麾幢、班剑四十人、虎贲甲卒。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "tang_commander",
+      "motif": "war_banner",
+      "sealChar": "昭",
+      "sourceCredit": "代像出处：参考初唐胡服骑马女俑与昭陵武士石刻意象改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-preqin-fuhao",
+        "relation": "军礼千秋",
+        "note": "自殷商妇好至大唐平阳，以战功赢得独立尊荣的女性统帅。"
+      },
+      {
+        "targetWomanId": "w-song-lianghongyu",
+        "relation": "娘子军魂",
+        "note": "娘子关的旌旗与黄天荡的桴鼓遥相呼应。"
+      }
+    ]
+  },
+  {
+    "id": "w-tang-xuetao",
+    "name": "薛涛",
+    "courtesyName": "字洪度",
+    "dynastyId": "tang",
+    "eraLabel": "中唐",
+    "lifespan": "约 768 — 832",
+    "birthplace": "长安生，久居成都（今四川成都）",
+    "tags": ["诗人", "科学", "工艺革新"],
+    "quote": "枝迎南北鸟，叶送往来风。",
+    "biography": "中唐著名女诗人、造纸工艺革新者。因诗才出众，曾获蜀中节度使韦皋奏请“女校书”之誉，与元稹、白居易、刘禹锡唱和。她亲手以木芙蓉皮、浣花溪水研制出深红小幅“薛涛笺”，成为中国造纸与文房史上的名品。",
+    "historicalSources": [
+      { "book": "《全唐诗》卷八百零三", "excerpt": "花开不同赏，花落不同悲。欲问相思处，花开花落时。" },
+      { "book": "《牧竖闲谈》", "excerpt": "蜀中松花纸、杂色流沙纸、彩霞金粉龙凤纸，皆不及薛涛所制十色小笺。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "tang_poet_fan",
+      "motif": "hibiscus_paper",
+      "sealChar": "涛",
+      "sourceCredit": "代像出处：参考成都望江楼清代薛涛刻石与唐代《捣练图》仕女线描改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-tang-yuxuanji",
+        "relation": "唐代双璧",
+        "note": "中晚唐两位以刚烈独立意识书写自我命运的女诗人。"
+      },
+      {
+        "targetWomanId": "w-song-zhushuzhen",
+        "relation": "幽怀寄诗",
+        "note": "以小笺咏物抒怀，影响宋代闺阁与文人女性诗词创作。"
+      }
+    ]
+  },
+  {
+    "id": "w-tang-yuxuanji",
+    "name": "鱼玄机",
+    "courtesyName": "字幼微",
+    "dynastyId": "tang",
+    "eraLabel": "晚唐",
+    "lifespan": "约 844 — 871",
+    "birthplace": "长安（今陕西西安）",
+    "tags": ["诗人"],
+    "quote": "自恨罗衣掩诗句，举头空羡榜中名。",
+    "biography": "晚唐极具叛逆精神的女诗人。她漫游崇真观南楼，观新科进士题名而慨叹女子无缘科举，写下震动后世的“自恨罗衣掩诗句，举头空羡榜中名”，直面性别制度对才华的束缚，留存诗作近五十首。",
+    "historicalSources": [
+      { "book": "《唐女郎鱼玄机诗》", "excerpt": "易求无价宝，难得有心郎。" },
+      { "book": "《游崇真观南楼睹新及第题名处》", "excerpt": "云峰满目放春晴，历历银钩指下生。自恨罗衣掩诗句，举头空羡榜中名。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "tang_taoist_poet",
+      "motif": "cloud_scroll",
+      "sealChar": "微",
+      "sourceCredit": "代像出处：参考晚唐女冠服饰壁画与长安曲江诗意图式改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-modern-qiujin",
+        "relation": "破壁先声",
+        "note": "从“自恨罗衣掩诗句”到“不惜千金买宝刀”，千年之后终于破茧而出。"
+      }
+    ]
+  },
+  {
+    "id": "w-tang-gongsun",
+    "name": "公孙大娘",
+    "courtesyName": "",
+    "dynastyId": "tang",
+    "eraLabel": "开元盛唐",
+    "lifespan": "约 690 — 755",
+    "birthplace": "长安教坊",
+    "tags": ["乐舞家", "艺术革新"],
+    "quote": "昔有佳人公孙氏，一舞剑器动四方。",
+    "biography": "开元盛世最具传奇色彩的剑舞大师。她将刚劲凌厉的武术剑法融于乐舞节奏之中，一曲《剑器浑脱》令观者如山、天地低昂。狂草大师张旭观其舞剑而悟笔法之神，诗圣杜甫更以《观公孙大娘弟子舞剑器行》为其立传。",
+    "historicalSources": [
+      { "book": "杜甫《观公孙大娘弟子舞剑器行》", "excerpt": "㸌如羿射九日落，矫如群帝骖龙翔。来如雷霆收震怒，罢如江海凝清光。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "sword_dancer",
+      "motif": "twin_swords",
+      "sealChar": "剑",
+      "sourceCredit": "代像出处：参考敦煌莫高窟盛唐乐舞壁画与唐代舞剑女俑动态改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-song-guandaosheng",
+        "relation": "笔舞相通",
+        "note": "公孙剑舞启迪盛唐草书，管道昇以刚柔笔意写墨竹入神。"
+      }
+    ]
+  },
+  {
+    "id": "w-tang-unnamed-silk",
+    "name": "丝路捣练女（佚名）",
+    "courtesyName": "",
+    "dynastyId": "tang",
+    "eraLabel": "盛唐",
+    "lifespan": "约 8 世纪",
+    "birthplace": "长安与河西走廊",
+    "tags": ["无名者", "工艺革新"],
+    "quote": "长安一片月，万户捣衣声。",
+    "biography": "张萱《捣练图》中俯身杵练、络线、熨烫的盛唐织染女工群像。她们撑起了大唐“庸调”赋税中的亿万匹绢帛，也是盛唐丝绸远销波斯与地中海世界背后最真实却未曾留名的创造者。",
+    "historicalSources": [
+      { "book": "唐·张萱《捣练图》（宋徽宗摹本）", "excerpt": "全卷分捣练、理线、熨烫三组，详实绘录唐代女性练帛工序。" }
+    ],
+    "portrait": {
+      "tier": "artifact_minimal",
+      "assetUrl": null,
+      "fallbackSilhouette": "silk_iron",
+      "motif": "charcoal_iron",
+      "sealChar": "练",
+      "sourceCredit": "无名者器物代像：以唐代炭熨斗与练杵致敬《捣练图》中的无名女工"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-preqin-unnamed-weaver",
+        "relation": "经纬相续",
+        "note": "从先秦织帛到盛唐捣练，织物上的温度代代相传。"
+      },
+      {
+        "targetWomanId": "w-song-unnamed-copyist",
+        "relation": "无名星火",
+        "note": "同样在市井与工坊中以双手支撑文明运转的无名女性。"
+      }
+    ]
+  },
+  {
+    "id": "w-song-liqingzhao",
+    "name": "李清照",
+    "courtesyName": "号易安居士",
+    "dynastyId": "song",
+    "eraLabel": "北宋末 — 南宋初",
+    "lifespan": "1084 — 约 1155",
+    "birthplace": "齐州济南（今山东济南）",
+    "tags": ["诗人", "词人", "文论家"],
+    "quote": "生当作人杰，死亦为鬼雄。",
+    "biography": "婉约词宗。早年与赵明诚金石唱和，词风明丽灵动；靖康南渡后历经国破家亡，笔锋转为沉郁苍凉。所著《词论》提出词“别是一家”，确立了词的独立美学地位，并写下《金石录后序》这一古代女性自传散文巅峰。",
+    "historicalSources": [
+      { "book": "《漱玉词》", "excerpt": "寻寻觅觅，冷冷清清，凄凄惨惨戚戚。" },
+      { "book": "《金石录后序》", "excerpt": "余建中辛巳，始归赵氏。时先君作礼部员外郎，丞相时作吏部侍郎。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "liqingzhao",
+      "motif": "plum_branch",
+      "sealChar": "易",
+      "sourceCredit": "代像出处：参考宋代团扇仕女图式与清代姜熏《李清照像》改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-song-zhushuzhen",
+        "relation": "两宋双璧",
+        "note": "同为两宋女词人代表，清照雄健苍凉，淑真幽微孤清。"
+      },
+      {
+        "targetWomanId": "w-modern-linhuiyin",
+        "relation": "金石文心",
+        "note": "跨越八百年，一位守护青铜碑刻，一位测绘古建梁枋。"
+      }
+    ]
+  },
+  {
+    "id": "w-song-zhushuzhen",
+    "name": "朱淑真",
+    "courtesyName": "号幽栖居士",
+    "dynastyId": "song",
+    "eraLabel": "南宋",
+    "lifespan": "约 1135 — 1180",
+    "birthplace": "钱塘（今浙江杭州）",
+    "tags": ["诗人", "词人"],
+    "quote": "宁可抱香枝头老，不随黄叶舞秋风。",
+    "biography": "南宋杰出女诗人、词人，工诗画、通音律。一生困于失意婚姻，却不肯向庸常低头，以清冷孤傲的笔触写下《断肠诗集》《断肠词》。即便生前手稿一度遭焚，仍借坊间传抄留存三百余首，成为宋代女性真情实录。",
+    "historicalSources": [
+      { "book": "《断肠诗集·黄花》", "excerpt": "土花能白又能红，晚节犹能爱此工。宁可抱香枝头老，不随黄叶舞秋风。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "song_poet_chrysanthemum",
+      "motif": "autumn_chrysanthemum",
+      "sealChar": "幽",
+      "sourceCredit": "代像出处：参考南宋马远、夏圭人物小景与宋代花鸟团扇意象改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-song-liqingzhao",
+        "relation": "同代词心",
+        "note": "《断肠》与《漱玉》并立两宋，映照南宋女性的精神世界。"
+      }
+    ]
+  },
+  {
+    "id": "w-song-lianghongyu",
+    "name": "梁红玉",
+    "courtesyName": "安国夫人",
+    "dynastyId": "song",
+    "eraLabel": "南宋初年",
+    "lifespan": "1102 — 1135",
+    "birthplace": "楚州山阳（今江苏淮安）",
+    "tags": ["统帅", "政治家"],
+    "quote": "亲执桴鼓，金兵终不得渡。",
+    "biography": "南宋著名抗金女统帅。出身军户，与韩世忠并肩作战。建炎四年黄天荡之战中，她亲登战船望楼擂鼓指挥水师，以八千宋军阻截金兀术十万大军四十八日，威震南北，获封“护国夫人”“杨国夫人”。",
+    "historicalSources": [
+      { "book": "《宋史·韩世忠传》", "excerpt": "世忠妻梁氏亲执桴鼓，金兵终不得渡，尽归所掠。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "song_drummer_general",
+      "motif": "war_drum",
+      "sealChar": "鼓",
+      "sourceCredit": "代像出处：参考南宋中兴四将图武官甲胄与江船战鼓意象改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-tang-pingyang",
+        "relation": "金鼓相闻",
+        "note": "同在乱世亲临阵前，以胆略改写战局。"
+      },
+      {
+        "targetWomanId": "w-preqin-fuhao",
+        "relation": "女将血脉",
+        "note": "从商代青铜钺到南宋黄天荡战鼓的跨越。"
+      }
+    ]
+  },
+  {
+    "id": "w-song-huangdaopo",
+    "name": "黄道婆",
+    "courtesyName": "黄婆婆",
+    "dynastyId": "song",
+    "eraLabel": "南宋末 — 元初",
+    "lifespan": "约 1245 — 1330",
+    "birthplace": "松江乌泥泾（今上海徐汇）",
+    "tags": ["科学", "工艺革新"],
+    "quote": "错纱配色，综线挈花，各有其法。",
+    "biography": "中国古代最杰出的棉纺织技术革新家。早年流落海南崖州三十余年，虚心向黎族姐妹学习棉纺技艺；晚年回归松江故里，改良轧棉搅车、弹棉弓与三锭脚踏纺纱车，令松江成为“衣被天下”的江南纺织中心。",
+    "historicalSources": [
+      { "book": "元·陶宗仪《南村辍耕录》", "excerpt": "乃教以做造捍弹纺织之具，至于错纱配色，综线挈花，各有其法。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "spindle_innovator",
+      "motif": "three_spindle_wheel",
+      "sealChar": "纺",
+      "sourceCredit": "代像出处：参考元代王祯《农书》三锭纺车木刻版画与黎锦纹样重构"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-preqin-leizu",
+        "relation": "织造双星",
+        "note": "一开丝帛之源，一兴棉布之盛，改写百姓寒暑衣食。"
+      },
+      {
+        "targetWomanId": "w-modern-unnamed-textile",
+        "relation": "江南纺声",
+        "note": "乌泥泾的脚踏纺车声，在六百年后化作上海机器纱厂的轰鸣。"
+      }
+    ]
+  },
+  {
+    "id": "w-song-guandaosheng",
+    "name": "管道昇",
+    "courtesyName": "字仲姬",
+    "dynastyId": "song",
+    "eraLabel": "宋末元初",
+    "lifespan": "1262 — 1319",
+    "birthplace": "湖州德清（今浙江德清）",
+    "tags": ["诗人", "书画家"],
+    "quote": "尔侬我侬，忒煞情多；情多处，热如火。",
+    "biography": "宋末元初最具影响力的女书画家与诗人。擅画墨竹梅兰，创“晴竹新篁”一格，笔致清劲洒脱；所作《我侬词》打破含蓄闺怨传统，坦率热烈。其书画作品获皇室收藏，成为古代女性艺术史标杆。",
+    "historicalSources": [
+      { "book": "《画史会要》", "excerpt": "管道昇字仲姬，善画墨竹，笔意清绝。" },
+      { "book": "《我侬词》", "excerpt": "把一块泥，捻一个你，塑一个我，将咱两个一齐打破，用水调和。" }
+    ],
+    "portrait": {
+      "tier": "archetype",
+      "assetUrl": null,
+      "fallbackSilhouette": "bamboo_painter",
+      "motif": "ink_bamboo",
+      "sealChar": "竹",
+      "sourceCredit": "代像出处：参考台北故宫藏管道昇《竹石图》墨竹笔韵与宋元文人画衣冠改绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-modern-hexiangning",
+        "relation": "丹青风骨",
+        "note": "皆以梅竹松狮寄托刚直人格的女书画家。"
+      }
+    ]
+  },
+  {
+    "id": "w-song-unnamed-copyist",
+    "name": "临安抄经女（佚名）",
+    "courtesyName": "",
+    "dynastyId": "song",
+    "eraLabel": "南宋",
+    "lifespan": "约 12 世纪",
+    "birthplace": "临安府（今浙江杭州）",
+    "tags": ["无名者", "抄书工匠"],
+    "quote": "愿以纤毫墨迹，留传后世。",
+    "biography": "南宋坊刻与抄经业兴盛，大批底层识字女性参与抄写佛经、医方与诗集以贴补家用，仅在卷尾留下“女弟子某氏敬写”字样，未留全名，却以工整楷墨保存了大量宋代典籍。",
+    "historicalSources": [
+      { "book": "南宋写经残卷题记", "excerpt": "临安女弟子敬写一卷，祈愿阖家平安。" }
+    ],
+    "portrait": {
+      "tier": "artifact_minimal",
+      "assetUrl": null,
+      "fallbackSilhouette": "oil_lamp_scroll",
+      "motif": "brush_inkstone",
+      "sealChar": "墨",
+      "sourceCredit": "无名者器物代像：以一盏青瓷油灯与半卷经书致敬沉默的大多数"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-tang-unnamed-silk",
+        "relation": "微光不灭",
+        "note": "从丝帛到写经，她们是历史长河中最温柔也最坚韧的底色。"
+      }
+    ]
+  },
+  {
+    "id": "w-modern-qiujin",
+    "name": "秋瑾",
+    "courtesyName": "号鉴湖女侠",
+    "dynastyId": "modern",
+    "eraLabel": "晚清近代",
+    "lifespan": "1875 — 1907",
+    "birthplace": "浙江山阴（今浙江绍兴）",
+    "tags": ["诗人", "统帅", "革命家"],
+    "quote": "秋风秋雨愁煞人。",
+    "biography": "中国近代民主革命先驱与女权运动先行者。东渡日本求学，创办《中国女报》，疾呼男女平权与女子自立；回国主持大通学堂，组织光复军反清起义。1907 年在绍兴轩亭口从容就义，年仅三十二岁。",
+    "historicalSources": [
+      { "book": "《秋瑾集·满江红》", "excerpt": "身不得，男儿列，心却比，男儿烈。" },
+      { "book": "《中国女报》发刊词", "excerpt": "吾辈爱自由，勉励自由一杯酒。男女平权天赋就，岂甘居牛后？" }
+    ],
+    "portrait": {
+      "tier": "historical_portrait",
+      "assetUrl": null,
+      "fallbackSilhouette": "qiujin_dagger",
+      "motif": "short_dagger",
+      "sealChar": "侠",
+      "sourceCredit": "传世真容转绘：参考 1904 年秋瑾东京持短剑历史摄影剪影重绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-tang-yuxuanji",
+        "relation": "千年回响",
+        "note": "冲破“罗衣掩诗句”的宿命，以血肉与报刊唤起女性觉醒。"
+      },
+      {
+        "targetWomanId": "w-modern-hexiangning",
+        "relation": "同盟挚友",
+        "note": "留日同盟会时期的挚友，共谋女学与救亡。"
+      }
+    ]
+  },
+  {
+    "id": "w-modern-linhuiyin",
+    "name": "林徽因",
+    "courtesyName": "原名徽音",
+    "dynastyId": "modern",
+    "eraLabel": "民国 — 新中国初",
+    "lifespan": "1904 — 1955",
+    "birthplace": "浙江杭州（祖籍福建闽侯）",
+    "tags": ["科学", "诗人", "建筑学家"],
+    "quote": "你是爱，是暖，是希望，你是人间的四月天。",
+    "biography": "中国第一位女性建筑学家、古建筑保护先驱与诗人。她与梁思成踏遍十五省两百余县，测绘发现山西五台山佛光寺唐代木构大殿，打破外国学界“中国已无唐代木构”断言；参与设计国徽、人民英雄纪念碑浮雕，并抢救景泰蓝工艺。",
+    "historicalSources": [
+      { "book": "《论中国建筑之几个特征》", "excerpt": "中国建筑为东方最显著的独立系统，渊源深远，而演进至为严整。" },
+      { "book": "《中国建筑史》测绘手记", "excerpt": "七月骄阳下攀爬佛光寺梁架，亲见唐大中十一年题记。" }
+    ],
+    "portrait": {
+      "tier": "historical_portrait",
+      "assetUrl": null,
+      "fallbackSilhouette": "architect_compass",
+      "motif": "dougong_bracket",
+      "sealChar": "徽",
+      "sourceCredit": "传世真容转绘：参考 1937 年林徽因测绘佛光寺历史影像剪影重绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-song-liqingzhao",
+        "relation": "护宝文心",
+        "note": "战火流离之中，一个守金石，一个测古建，皆为文明留种。"
+      },
+      {
+        "targetWomanId": "w-modern-wujianxiong",
+        "relation": "科学双星",
+        "note": "民国远赴重洋、以硬核专业打破性别偏见的女学者。"
+      }
+    ]
+  },
+  {
+    "id": "w-modern-wujianxiong",
+    "name": "吴健雄",
+    "courtesyName": "核物理女王",
+    "dynastyId": "modern",
+    "eraLabel": "近代 — 20 世纪",
+    "lifespan": "1912 — 1997",
+    "birthplace": "江苏太仓浏河",
+    "tags": ["科学", "物理学家"],
+    "quote": "在科学上，除了实验的真理，没有任何权威可以盲从。",
+    "biography": "世界著名实验物理学家、美国物理学会首位女性会长、首届沃尔夫物理学奖得主。1956 年她以极其精密的钴-60 低温β衰变实验，首次在实验上证实弱相互作用下宇称不守恒，改写了现代粒子物理学根基。",
+    "historicalSources": [
+      { "book": "Physical Review (1957)", "excerpt": "Experimental Test of Parity Conservation in Beta Decay — C. S. Wu et al." }
+    ],
+    "portrait": {
+      "tier": "historical_portrait",
+      "assetUrl": null,
+      "fallbackSilhouette": "physicist_atom",
+      "motif": "cobalt_orbit",
+      "sealChar": "雄",
+      "sourceCredit": "传世真容转绘：参考哥伦比亚大学实验室吴健雄历史摄影剪影重绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-modern-linqiaozhi",
+        "relation": "科医并耀",
+        "note": "20 世纪中国女性在现代物理学与现代医学领域的两座高峰。"
+      }
+    ]
+  },
+  {
+    "id": "w-modern-linqiaozhi",
+    "name": "林巧稚",
+    "courtesyName": "万婴之母",
+    "dynastyId": "modern",
+    "eraLabel": "近代 — 20 世纪",
+    "lifespan": "1901 — 1983",
+    "birthplace": "福建厦门鼓浪屿",
+    "tags": ["科学", "医者"],
+    "quote": "我是一辈子的值班医生。",
+    "biography": "中国现代妇产科学主要开拓者与奠基人、北京协和医院首位中国籍妇产科主任、中国科学院首位女学部委员。她亲手接生五万余名婴儿，在胎儿宫内呼吸、新生儿溶血症等领域取得突破，毕生守候产房。",
+    "historicalSources": [
+      { "book": "《妇科肿瘤学》序言", "excerpt": "临床医生的眼睛必须永远盯着病人，而不是只盯着书本。" }
+    ],
+    "portrait": {
+      "tier": "historical_portrait",
+      "assetUrl": null,
+      "fallbackSilhouette": "doctor_lamp",
+      "motif": "stethoscope_crane",
+      "sealChar": "稚",
+      "sourceCredit": "传世真容转绘：参考协和医院林巧稚出诊历史档案照片剪影重绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-modern-wujianxiong",
+        "relation": "格物济世",
+        "note": "同为以毕生专注突破学科天花板的现代中国女科学家。"
+      }
+    ]
+  },
+  {
+    "id": "w-modern-hexiangning",
+    "name": "何香凝",
+    "courtesyName": "号双清楼主",
+    "dynastyId": "modern",
+    "eraLabel": "晚清 — 20 世纪",
+    "lifespan": "1878 — 1972",
+    "birthplace": "香港（祖籍广东南海）",
+    "tags": ["诗人", "书画家", "政治家"],
+    "quote": "愿借丹青写狮虎，唤起山河万里春。",
+    "biography": "近代著名女革命家、画家与社会活动家。中国同盟会最早的女会员之一，早年赴日习画，擅绘狮、虎、松、梅，画风雄健苍浑。抗战时期义卖画作筹款救亡，以刚烈艺术回应时代风暴。",
+    "historicalSources": [
+      { "book": "《双清诗画集》", "excerpt": "国仇未报心难死，忍作寻常儿女啼。" }
+    ],
+    "portrait": {
+      "tier": "historical_portrait",
+      "assetUrl": null,
+      "fallbackSilhouette": "painter_plum",
+      "motif": "pine_lion",
+      "sealChar": "凝",
+      "sourceCredit": "传世真容转绘：参考何香凝美术馆藏历史肖像与松梅画意剪影重绘"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-modern-qiujin",
+        "relation": "双清侠影",
+        "note": "留日时期相知相惜，一生以诗画追念秋瑾壮志。"
+      },
+      {
+        "targetWomanId": "w-song-guandaosheng",
+        "relation": "墨梅松竹",
+        "note": "从宋元晴竹到近代雄狮劲松，女画家笔下的风骨演变。"
+      }
+    ]
+  },
+  {
+    "id": "w-modern-unnamed-textile",
+    "name": "沪上纱厂女工（佚名）",
+    "courtesyName": "",
+    "dynastyId": "modern",
+    "eraLabel": "民国时期",
+    "lifespan": "约 1920 — 1940 年代",
+    "birthplace": "上海杨树浦与苏州河畔",
+    "tags": ["无名者", "工艺革新"],
+    "quote": "晨星未落入厂门，夜灯长明接断纱。",
+    "biography": "20 世纪上半叶中国近代工业中人数最庞大的女性劳动群体。她们从江南乡间走进轰鸣的机器纱厂，在十二小时轮班、棉絮漫天的车间中完成中国最早的现代产业化转型，并在夜校识字、互助结社，成为近代社会变革不可忽视的力量。",
+    "historicalSources": [
+      { "book": "《上海纺织工业史料》", "excerpt": "民国二十年前后，沪上各大纱厂女工占比逾七成，承担清花、细纱、摇纱主力工序。" }
+    ],
+    "portrait": {
+      "tier": "artifact_minimal",
+      "assetUrl": null,
+      "fallbackSilhouette": "factory_bobbin",
+      "motif": "brass_bobbin",
+      "sealChar": "纱",
+      "sourceCredit": "无名者器物代像：以近代木纱锭与搪瓷饭盒致敬百万产业女工"
+    },
+    "connections": [
+      {
+        "targetWomanId": "w-song-huangdaopo",
+        "relation": "百代织声",
+        "note": "同在黄浦江畔，六百年间从手摇三锭车走到近代大纺织厂。"
+      },
+      {
+        "targetWomanId": "w-preqin-unnamed-weaver",
+        "relation": "沉默长河",
+        "note": "三千年织造史两端，同样未留全名却支撑时代衣被的女性。"
+      }
+    ]
+  }
+]

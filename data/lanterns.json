@@ -1,0 +1,199 @@
+[
+  {
+    "id": "lantern-preqin-001",
+    "dynastyId": "pre-qin",
+    "themeTitle": "青铜与玄鸟 · 商周巾帼",
+    "themeSubtitle": "甲骨铭文与礼乐黎明中的女性力量",
+    "status": "lit",
+    "curatorNote": "收录先秦时期在军政、诗乐、桑蚕与矿冶领域留下最早历史印记的六位代表女性与无名织工。",
+    "riverPosition": { "x": -9.5, "y": 1.35, "z": -112.0 },
+    "faces": [
+      "w-preqin-fuhao",
+      "w-preqin-xumufuren",
+      "w-preqin-leizu",
+      "w-preqin-baqing",
+      "w-preqin-zhonglichun",
+      "w-preqin-unnamed-weaver"
+    ]
+  },
+  {
+    "id": "lantern-preqin-002",
+    "dynastyId": "pre-qin",
+    "themeTitle": "载驰风雅 · 诗经女声",
+    "themeSubtitle": "以言语直面家国危局的先秦女性",
+    "status": "lit",
+    "curatorNote": "以许穆夫人与钟离春为主轴，映照先秦女性在危邦之际的担当、才智与远见。",
+    "riverPosition": { "x": 6.8, "y": 1.15, "z": -102.5 },
+    "faces": [
+      "w-preqin-xumufuren",
+      "w-preqin-zhonglichun",
+      "w-preqin-fuhao",
+      "w-preqin-baqing",
+      "w-preqin-leizu",
+      "w-preqin-unnamed-weaver"
+    ]
+  },
+  {
+    "id": "lantern-preqin-003",
+    "dynastyId": "pre-qin",
+    "themeTitle": "桑林丹穴 · 器物源流",
+    "themeSubtitle": "养蚕织帛与采矿冶炼的早期科技火种",
+    "status": "lit",
+    "curatorNote": "聚焦上古丝绸发明、先秦织造女工与战国丹砂冶炼，重新发现被史书简写的女性科技史。",
+    "riverPosition": { "x": -2.4, "y": 1.45, "z": -93.0 },
+    "faces": [
+      "w-preqin-leizu",
+      "w-preqin-baqing",
+      "w-preqin-unnamed-weaver",
+      "w-preqin-fuhao",
+      "w-preqin-xumufuren",
+      "w-preqin-zhonglichun"
+    ]
+  },
+  {
+    "id": "lantern-tang-001",
+    "dynastyId": "tang",
+    "themeTitle": "长安锦绣 · 盛唐群芳",
+    "themeSubtitle": "诗文、剑舞与娘子军共筑的开放气象",
+    "status": "lit",
+    "curatorNote": "本盏汇聚初唐至晚唐六位女性：从内掌诏命的上官婉儿到一舞动四方的公孙大娘，尽显盛唐张力。",
+    "riverPosition": { "x": -11.0, "y": 1.5, "z": -40.5 },
+    "faces": [
+      "w-tang-shangguanwaner",
+      "w-tang-pingyang",
+      "w-tang-xuetao",
+      "w-tang-yuxuanji",
+      "w-tang-gongsun",
+      "w-tang-unnamed-silk"
+    ]
+  },
+  {
+    "id": "lantern-tang-002",
+    "dynastyId": "tang",
+    "themeTitle": "浣花彩笺 · 唐诗女校书",
+    "themeSubtitle": "罗衣难掩诗句，彩笺流芳蜀中",
+    "status": "lit",
+    "curatorNote": "以薛涛、鱼玄机与上官婉儿为核心，呈现唐代女性在诗歌创作、批评与造纸工艺上的光芒。",
+    "riverPosition": { "x": 8.4, "y": 1.25, "z": -31.0 },
+    "faces": [
+      "w-tang-xuetao",
+      "w-tang-yuxuanji",
+      "w-tang-shangguanwaner",
+      "w-tang-gongsun",
+      "w-tang-unnamed-silk",
+      "w-tang-pingyang"
+    ]
+  },
+  {
+    "id": "lantern-tang-003",
+    "dynastyId": "tang",
+    "themeTitle": "娘子关月 · 剑器与练帛",
+    "themeSubtitle": "塞上旌旗与万户捣衣的盛唐双面",
+    "status": "lit",
+    "curatorNote": "一面是平阳昭公主的金鼓与公孙大娘的剑光，一面是《捣练图》中万户织练的灯火。",
+    "riverPosition": { "x": -1.8, "y": 1.35, "z": -20.5 },
+    "faces": [
+      "w-tang-pingyang",
+      "w-tang-gongsun",
+      "w-tang-unnamed-silk",
+      "w-tang-shangguanwaner",
+      "w-tang-xuetao",
+      "w-tang-yuxuanji"
+    ]
+  },
+  {
+    "id": "lantern-song-001",
+    "dynastyId": "song",
+    "themeTitle": "两宋词心与笔墨",
+    "themeSubtitle": "婉约与豪放之外，她们以文史立身",
+    "status": "lit",
+    "curatorNote": "本盏收录六位宋元时期在诗词、书画、抗金、棉纺与坊刻抄经领域留下深远印记的女性。",
+    "riverPosition": { "x": -7.2, "y": 1.4, "z": -9.5 },
+    "faces": [
+      "w-song-liqingzhao",
+      "w-song-zhushuzhen",
+      "w-song-guandaosheng",
+      "w-song-lianghongyu",
+      "w-song-huangdaopo",
+      "w-song-unnamed-copyist"
+    ]
+  },
+  {
+    "id": "lantern-song-002",
+    "dynastyId": "song",
+    "themeTitle": "江南纺声 · 格物与民生",
+    "themeSubtitle": "三锭纺车与晴竹墨痕里的宋元日常",
+    "status": "lit",
+    "curatorNote": "以黄道婆棉纺革新与临安无名抄经女为中心，凝视江南市井与手工业中的女性智慧。",
+    "riverPosition": { "x": 9.2, "y": 1.2, "z": 1.8 },
+    "faces": [
+      "w-song-huangdaopo",
+      "w-song-unnamed-copyist",
+      "w-song-guandaosheng",
+      "w-song-liqingzhao",
+      "w-song-zhushuzhen",
+      "w-song-lianghongyu"
+    ]
+  },
+  {
+    "id": "lantern-song-003",
+    "dynastyId": "song",
+    "themeTitle": "黄天荡鼓 · 南渡风骨",
+    "themeSubtitle": "靖康烟云下不屈的笔锋与战鼓",
+    "status": "lit",
+    "curatorNote": "梁红玉擂鼓阻金，李清照写“生当作人杰”，朱淑真宁抱香枝老，尽显南渡风骨。",
+    "riverPosition": { "x": -3.0, "y": 1.45, "z": 11.2 },
+    "faces": [
+      "w-song-lianghongyu",
+      "w-song-liqingzhao",
+      "w-song-zhushuzhen",
+      "w-song-guandaosheng",
+      "w-song-huangdaopo",
+      "w-song-unnamed-copyist"
+    ]
+  },
+  {
+    "id": "lantern-modern-001",
+    "dynastyId": "modern",
+    "themeTitle": "破晓群星 · 科学与觉醒",
+    "themeSubtitle": "走出闺阁，步入实验室、产房与古建测绘场",
+    "status": "lit",
+    "curatorNote": "汇聚近代在粒子物理、建筑史、现代妇产医学与女权革命中开风气之先的六位女性与无名女工。",
+    "riverPosition": { "x": -8.5, "y": 1.4, "z": 50.0 },
+    "faces": [
+      "w-modern-qiujin",
+      "w-modern-linhuiyin",
+      "w-modern-wujianxiong",
+      "w-modern-linqiaozhi",
+      "w-modern-hexiangning",
+      "w-modern-unnamed-textile"
+    ]
+  },
+  {
+    "id": "lantern-modern-002",
+    "dynastyId": "modern",
+    "themeTitle": "海棠窗影 · 现代之路",
+    "themeSubtitle": "从鉴湖短剑到苏州河畔的机器纱锭",
+    "status": "lit",
+    "curatorNote": "交织女科学家、女画家与百万纱厂女工的近代图景，看见时代转型中不同阶层女性的同行。",
+    "riverPosition": { "x": 7.6, "y": 1.25, "z": 61.5 },
+    "faces": [
+      "w-modern-wujianxiong",
+      "w-modern-linqiaozhi",
+      "w-modern-linhuiyin",
+      "w-modern-unnamed-textile",
+      "w-modern-qiujin",
+      "w-modern-hexiangning"
+    ]
+  },
+  {
+    "id": "lantern-unlit-1024",
+    "dynastyId": "modern",
+    "themeTitle": "待点亮之灯 · 续灯计划",
+    "themeSubtitle": "点击为史海遗珠或家族先辈点亮一盏灯",
+    "status": "unlit",
+    "curatorNote": "长河尽头留有一盏未燃之灯，邀你写下外婆、母亲或史海遗珠的名字，与三千年群星共耀。",
+    "riverPosition": { "x": 1.2, "y": 1.05, "z": 71.0 },
+    "faces": []
+  }
+]
